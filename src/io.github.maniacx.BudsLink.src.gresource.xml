@@ -137,6 +137,12 @@
         <file>lib/devices/sony/deviceConfigs/WI-C100.js</file>
         <file>lib/devices/sony/deviceConfigs/WI-SP600N.js</file>
 
+        <file>lib/devices/soundcore/soundcoreConfig.js</file>
+        <file>lib/devices/soundcore/soundcoreDevice.js</file>
+        <file>lib/devices/soundcore/soundcoreSocket.js</file>
+
+        <file>lib/devices/soundcore/deviceConfigs/Space-A40.js</file>
+
         <file>lib/widgets/iconGroups.js</file>
 
         <file>main.js</file>
@@ -145,6 +151,7 @@
         <file>preferences/devices/galaxyBuds/configureWindow.js</file>
         <file>preferences/devices/nothingBuds/configureWindow.js</file>
         <file>preferences/devices/sony/configureWindow.js</file>
+        <file>preferences/devices/soundcore/configureWindow.js</file>
         <file>preferences/widgets/checkBoxesRowWidget.js</file>
         <file>preferences/widgets/dropDownRowWidget.js</file>
         <file>preferences/widgets/equalizerWidget.js</file>

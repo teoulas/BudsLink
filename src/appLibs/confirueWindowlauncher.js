@@ -2,6 +2,7 @@ import * as Airpods from '../preferences/devices/airpods/configureWindow.js';
 import * as Sony from '../preferences/devices/sony/configureWindow.js';
 import * as GalaxyBuds from '../preferences/devices/galaxyBuds/configureWindow.js';
 import * as NothingBuds from '../preferences/devices/nothingBuds/configureWindow.js';
+import * as Soundcore from '../preferences/devices/soundcore/configureWindow.js';
 
 let _settings = null;
 let _gettext = null;
@@ -44,6 +45,10 @@ export function createConfigureWindow({
         case 'nothingBuds':
             Prefs = NothingBuds;
             schemaKey = 'nothing-buds-list';
+            break;
+        case 'soundcore':
+            Prefs = Soundcore;
+            schemaKey = 'soundcore-list';
             break;
         default:
             return null;
